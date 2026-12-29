@@ -1,4 +1,4 @@
-﻿---
+---
 name: scoop-bucket-commit-message
 description: Format Scoop bucket Git commit messages and pull request titles. Use when committing, amending, reviewing, or generating messages for Scoop bucket manifest additions, app version updates, manifest fixes, bucket maintenance, or any change under bucket/, scripts/, bin/, or Scoop bucket workflow files.
 ---
