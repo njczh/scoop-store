@@ -1,0 +1,40 @@
+{
+    "version": "0.88.1",
+    "description": "Native desktop automation driver with a command-line interface and an MCP server over stdio.",
+    "homepage": "https://cua.ai/docs/cua-driver",
+    "license": "MIT",
+    "notes": "Scoop installs the driver without enabling autostart or configuring MCP clients. Driver settings and caches in ~/.cua-driver and ~/.cua-driver-rs are managed by the application.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.88.1/cua-driver-rs-0.88.1-windows-x86_64-cli.zip",
+            "hash": "b9750365e432ca915b6a9af08816e8b1c4664848bdd8a685950de069562151da",
+            "extract_dir": "cua-driver-rs-0.88.1-windows-x86_64-cli"
+        },
+        "arm64": {
+            "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.88.1/cua-driver-rs-0.88.1-windows-arm64-cli.zip",
+            "hash": "2a82454c29262338e1a975222805a3a6e204e0e31a0f98a047376a13161d9929",
+            "extract_dir": "cua-driver-rs-0.88.1-windows-arm64-cli"
+        }
+    },
+    "bin": "cua-driver.exe",
+    "checkver": {
+        "url": "https://raw.githubusercontent.com/trycua/cua/refs/heads/main/.github/release-state/cua-driver-rs-published-version",
+        "regex": "^(\\d+\\.\\d+\\.\\d+)\\s*$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v$version/cua-driver-rs-$version-windows-x86_64-cli.zip",
+                "extract_dir": "cua-driver-rs-$version-windows-x86_64-cli"
+            },
+            "arm64": {
+                "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v$version/cua-driver-rs-$version-windows-arm64-cli.zip",
+                "extract_dir": "cua-driver-rs-$version-windows-arm64-cli"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS",
+            "regex": "$sha256\\s+$basename"
+        }
+    }
+}
