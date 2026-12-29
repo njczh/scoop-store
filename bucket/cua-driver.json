@@ -1,19 +1,19 @@
 {
-    "version": "0.88.1",
+    "version": "0.88.2",
     "description": "Native desktop automation driver with a command-line interface and an MCP server over stdio.",
     "homepage": "https://cua.ai/docs/cua-driver",
     "license": "MIT",
     "notes": "Scoop installs the driver without enabling autostart or configuring MCP clients. Driver settings and caches in ~/.cua-driver and ~/.cua-driver-rs are managed by the application.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.88.1/cua-driver-rs-0.88.1-windows-x86_64-cli.zip",
-            "hash": "b9750365e432ca915b6a9af08816e8b1c4664848bdd8a685950de069562151da",
-            "extract_dir": "cua-driver-rs-0.88.1-windows-x86_64-cli"
+            "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.88.2/cua-driver-rs-0.88.2-windows-x86_64-cli.zip",
+            "hash": "dbb712638e5512342bdb3af19245c4cf9ad84c451383a37d87df609606222708",
+            "extract_dir": "cua-driver-rs-0.88.2-windows-x86_64-cli"
         },
         "arm64": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.88.1/cua-driver-rs-0.88.1-windows-arm64-cli.zip",
-            "hash": "2a82454c29262338e1a975222805a3a6e204e0e31a0f98a047376a13161d9929",
-            "extract_dir": "cua-driver-rs-0.88.1-windows-arm64-cli"
+            "url": "https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.88.2/cua-driver-rs-0.88.2-windows-arm64-cli.zip",
+            "hash": "6f031a999c4018067c6db029703893c90412f57aab0d4530a9b5fafea7bd8a43",
+            "extract_dir": "cua-driver-rs-0.88.2-windows-arm64-cli"
         }
     },
     "bin": "cua-driver.exe",
